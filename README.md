@@ -11,7 +11,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Strict Species Scope:** Currently supports **Canines** and **Felines** (with **Equines** next on the list). I have zero plans to include reptiles, rodents, bears, avians, insects, etc. If you want them -  feel free to fork the lorebook and add them yourself.
+> **Strict Species Scope:** Currently supports **Canines** and **Felines**. I have zero plans to include reptiles, rodents, bears, avians, insects, etc. If you want them -  feel free to fork the lorebook and add them yourself.
 
 ---
 
@@ -74,7 +74,6 @@ To prevent the LLM from hallucinating human traits or kemonomimi, adjust the voc
 ## // Roadmap (TODO)
 - [x] Canines
 - [x] Felines
-- [ ] Equines
 - [ ] Earn more money and test on Gemini 4 Argon *(mission impossible)*
 
 ---
