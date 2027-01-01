@@ -39,7 +39,7 @@ Because I'm tired of seeing kemonomimi and ferals when I want pure anthro. I'm t
 ## // Tested Models
 
 * **DeepSeek v4.1 flash 1017** — Primary testing ground. *(Why not Claude/Argon/GLM? Because I don't have millions of dollars to burn on API tests, lol).*
-* **Gemini 3.7** — Works really well!
+* **Gemini, Gemma, Kimi** — Works really well!
 
 ---
 
